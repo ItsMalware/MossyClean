@@ -4,7 +4,7 @@
 
 Mossy Clean is an industrial-grade duplicate file finder and organizer designed with a premium "Glassmorphic Pro" aesthetic. It combines bit-perfect SHA-256 discovery with a "Code Protection Engine" to keep your development environment safe and tidy.
 
-![Mossy Mascot](https://github.com/ItsMalware/MossyClean/raw/main/.agent/agent.png)
+![Mossy Mascot](https://github.com/ItsMalware/MossyClean/raw/main/MossyClean/Resources/agent.png)
 
 ## 💎 Features
 
@@ -18,8 +18,8 @@ Mossy Clean is an industrial-grade duplicate file finder and organizer designed 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- macOS 13.0+
-- Swift 5.9+
+- macOS 14.0+ (`Package.swift` declares `.macOS(.v14)`)
+- Swift 6.0+ (`swift-tools-version: 6.0`)
 
 ### Installation
 1. Clone the repository:
@@ -41,7 +41,7 @@ Mossy Clean is built for experts. The **Expert Risk Override** flow ensures that
 
 ## ⚖️ License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 ---
 *Built with ❤️ for Groundskeeper **itsmalware*** 🌿🤖🛡️
